@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Control de Métricas - Teleservicios</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <section class="panel main-table-section">
+            <h2>Registro Diario</h2>
+            <div class="table-wrapper">
+                <table id="tabla-diaria">
+                    <thead>
+                        <tr>
+                            <th>Día / Fecha</th>
+                            <th>Clientes AD</th>
+                            <th>Monto AD</th>
+                            <th>Clientes RW</th>
+                            <th>Monto RW</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-datos">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel ranking-section">
+            <h2>Cuadro de Líderes (TOP 3)</h2>
+            
+            <div class="card-top" id="top-clientes-ad">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">TOP</th>
+                            <th style="width: 30%;">FECHA</th>
+                            <th>CLIENTES AD</th>
+                        </tr>
+                    </thead>
+                    <tbody class="ranking-body"></tbody>
+                </table>
+            </div>
+
+            <div class="card-top" id="top-monto-ad">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">TOP</th>
+                            <th style="width: 30%;">FECHA</th>
+                            <th>MONTO AD</th>
+                        </tr>
+                    </thead>
+                    <tbody class="ranking-body"></tbody>
+                </table>
+            </div>
+
+            <div class="card-top" id="top-clientes-rw">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">TOP</th>
+                            <th style="width: 30%;">FECHA</th>
+                            <th>CLIENTES RW</th>
+                        </tr>
+                    </thead>
+                    <tbody class="ranking-body"></tbody>
+                </table>
+            </div>
+
+            <div class="card-top" id="top-monto-rw">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">TOP</th>
+                            <th style="width: 30%;">FECHA</th>
+                            <th>MONTO RW</th>
+                        </tr>
+                    </thead>
+                    <tbody class="ranking-body"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="panel summary-section">
+            <h2>Resumen Acumulado</h2>
+            
+            <div class="total-box primary">
+                <div class="label">Total Monto AD</div>
+                <div class="value" id="total-general-ad">S/ 0.00</div>
+            </div>
+            
+            <div class="total-box secondary">
+                <div class="label">Total Monto RW</div>
+                <div class="value" id="total-general-rw">S/ 0.00</div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
